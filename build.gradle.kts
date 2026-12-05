@@ -9,11 +9,11 @@ buildscript {
     }
 
     dependencies {
-        classpath("com.android.tools.build:gradle:9.2.1")
+        classpath("com.android.tools.build:gradle:9.5.3")
         classpath("io.gitlab.arturbosch.detekt:detekt-gradle-plugin:1.23.8")
-        classpath("org.jacoco:org.jacoco.core:0.8.15")
+        classpath("org.jacoco:org.jacoco.core:0.8.16")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.0")
-        classpath("com.diffplug.spotless:spotless-plugin-gradle:8.8.0")
+        classpath("com.diffplug.spotless:spotless-plugin-gradle:8.12.0")
     }
 }
 

@@ -284,18 +284,18 @@ android {
 
 dependencies {
     detektPlugins("io.gitlab.arturbosch.detekt:detekt-formatting:1.23.8")
-    implementation("androidx.annotation:annotation:1.10.0")
-    implementation("androidx.core:core-ktx:1.5.0") //   # stable, for Liar API: Fatal Exception: java.lang.NoSuchMethodError: No virtual method getRoundedCorner(I)Landroid/view/RoundedCorner; in class Landroid/view/Display
-    implementation("com.google.code.gson:gson:2.14.0")
+    implementation("androidx.annotation:annotation:1.11.0")
+    implementation("androidx.core:core-ktx:1.15.0") //   # stable, for Liar API: Fatal Exception: java.lang.NoSuchMethodError: No virtual method getRoundedCorner(I)Landroid/view/RoundedCorner; in class Landroid/view/Display
+    implementation("com.google.code.gson:gson:2.15.0")
     implementation("com.jakewharton.timber:timber:5.0.1")
-    implementation("commons-codec:commons-codec:1.22.0")
-    implementation("com.squareup.okhttp3:okhttp:5.4.0")
-    implementation("org.apache.commons:commons-lang3:3.20.0")
-    implementation("org.conscrypt:conscrypt-android:2.6.1")
+    implementation("commons-codec:commons-codec:1.23.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
+    implementation("org.apache.commons:commons-lang3:3.22.0")
+    implementation("org.conscrypt:conscrypt-android:2.10.0")
     testImplementation("androidx.test.ext:junit:1.3.0")
     testImplementation("androidx.test:runner:1.7.0")
-    testImplementation("io.mockk:mockk:1.14.11")
+    testImplementation("io.mockk:mockk:1.14.13")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.robolectric:robolectric:4.16.1")
-    testImplementation("org.conscrypt:conscrypt-openjdk-uber:2.6.1")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+    testImplementation("org.conscrypt:conscrypt-openjdk-uber:2.10.0")
 }
