@@ -275,9 +275,7 @@ android {
     lint {
         abortOnError = true
         checkAllWarnings = true
-        htmlReport = true
         warningsAsErrors = false
-        xmlReport = false
         targetSdk = 37
     }
 }
